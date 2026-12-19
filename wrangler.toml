@@ -1,0 +1,12 @@
+name = "astrocade-mcp-proxy"
+main = "src/index.js"
+compatibility_date = "2025-12-01"
+
+# TODO: ganti mcp.example.com dengan subdomain kamu sendiri, misalnya
+# mcp.domainmu.com. Hostname itu harus berada di zone Cloudflare pada akun
+# yang sama. Dengan custom_domain, Cloudflare membuat DNS record dan
+# sertifikat otomatis saat deploy.
+# Jangan lupa juga ganti PROXY_ORIGIN di src/index.js agar sama.
+routes = [
+  { pattern = "mcp.example.com", custom_domain = true },
+]
